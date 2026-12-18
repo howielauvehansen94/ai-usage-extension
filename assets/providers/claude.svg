@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-  <path fill="#d3633e" fill-rule="evenodd" d="
-    M10.5 1 H13.5 L14 5.5 L18 2.8 L20.5 5 L18 9
-    L23 10 V13 L18 14.5 L21 18.5 L18.5 21 L14 18
-    L13.5 23 H10.5 L10 18 L5.5 21 L3 18.5 L6 14.5
-    L1 13 V10 L6 9 L3.5 5 L6 2.8 L10 5.5 Z
-    M8 10 H10.5 V14 H8 Z M13.5 10 H16 V14 H13.5 Z"/>
-</svg>
+<svg height="1em" style="flex:none;line-height:1" viewBox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><title>Claude Code</title><path clip-rule="evenodd" d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z" fill="#D97757" fill-rule="evenodd"></path></svg>
