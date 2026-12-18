@@ -1,0 +1,419 @@
+/* Bifrost Teal 6.13.1 palette for GNOME Shell 46 (St CSS has no custom properties). */
+
+.ai-usage-panel {
+    spacing: 10px;
+}
+
+.ai-usage-panel-item {
+    spacing: 4px;
+}
+
+.ai-usage-panel-code {
+    font-size: 8pt;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.ai-usage-panel-warn {
+    color: #ffdb70;
+}
+
+.ai-usage-panel-percent {
+    font-size: 10pt;
+    font-weight: 700;
+    font-feature-settings: "tnum";
+}
+
+.ai-usage-panel-percent.ai-level-warn {
+    color: #ffdb70;
+}
+
+.ai-usage-panel-percent.ai-level-crit {
+    color: #ff4b33;
+}
+
+.popup-menu-item.ai-usage-menu-item,
+.ai-usage-menu-item {
+    padding: 0;
+}
+
+.ai-usage-root {
+    width: 360px;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    spacing: 10px;
+}
+
+.ai-usage-dark {
+    background-color: #071627;
+    border-color: #243242;
+    color: #f3f3f6;
+}
+
+.ai-usage-light {
+    background-color: #f3f3f6;
+    border-color: #d3d3df;
+    color: #071627;
+}
+
+.ai-usage-header {
+    width: 360px;
+    spacing: 10px;
+}
+
+.ai-usage-title-box {
+    spacing: 2px;
+}
+
+.ai-usage-title {
+    font-size: 12pt;
+    font-weight: 700;
+}
+
+.ai-usage-updated,
+.ai-usage-reset,
+.ai-usage-group-name {
+    font-size: 8.25pt;
+}
+
+.ai-usage-dark .ai-usage-updated,
+.ai-usage-dark .ai-usage-reset,
+.ai-usage-dark .ai-usage-group-name {
+    color: #8a98a8;
+}
+
+.ai-usage-light .ai-usage-updated,
+.ai-usage-light .ai-usage-reset,
+.ai-usage-light .ai-usage-group-name {
+    color: #565776;
+}
+
+.ai-usage-dark .ai-level-ok {
+    color: #0df2d7;
+}
+
+.ai-usage-dark .ai-level-warn {
+    color: #ffdb70;
+}
+
+.ai-usage-dark .ai-level-crit {
+    color: #ff4b33;
+}
+
+.ai-usage-light .ai-level-ok {
+    color: #007375;
+}
+
+.ai-usage-light .ai-level-warn {
+    color: #99620a;
+}
+
+.ai-usage-light .ai-level-crit {
+    color: #b92b18;
+}
+
+.ai-usage-icon-button {
+    width: 28px;
+    height: 28px;
+    border-radius: 18px;
+    padding: 5px;
+    background-color: transparent;
+    border: 1px solid transparent;
+}
+
+.ai-usage-dark .ai-usage-icon {
+    color: #0df2d7;
+}
+
+.ai-usage-light .ai-usage-icon {
+    color: #007375;
+}
+
+.ai-usage-dark .ai-usage-icon-button:hover,
+.ai-usage-dark .ai-usage-icon-button:focus {
+    background-color: #003c42;
+}
+
+.ai-usage-light .ai-usage-icon-button:hover,
+.ai-usage-light .ai-usage-icon-button:focus {
+    background-color: #cafcf6;
+}
+
+.ai-usage-dark .ai-usage-icon-button:hover .ai-usage-icon,
+.ai-usage-dark .ai-usage-icon-button:focus .ai-usage-icon {
+    color: #9efaef;
+}
+
+.ai-usage-light .ai-usage-icon-button:hover .ai-usage-icon,
+.ai-usage-light .ai-usage-icon-button:focus .ai-usage-icon {
+    color: #003c42;
+}
+
+.ai-usage-dark .ai-usage-icon-button:focus {
+    border-color: #0df2d7;
+}
+
+.ai-usage-light .ai-usage-icon-button:focus {
+    border-color: #007375;
+}
+
+.ai-usage-dark .ai-usage-icon-button.ai-usage-icon-button-inactive .ai-usage-icon {
+    color: #8a98a8;
+}
+
+.ai-usage-light .ai-usage-icon-button.ai-usage-icon-button-inactive .ai-usage-icon {
+    color: #565776;
+}
+
+.ai-usage-dark .ai-usage-icon-button.ai-usage-icon-button-inactive:hover,
+.ai-usage-dark .ai-usage-icon-button.ai-usage-icon-button-inactive:focus {
+    background-color: #1a2b3d;
+}
+
+.ai-usage-light .ai-usage-icon-button.ai-usage-icon-button-inactive:hover,
+.ai-usage-light .ai-usage-icon-button.ai-usage-icon-button-inactive:focus {
+    background-color: #e3e3e8;
+}
+
+.ai-usage-sections {
+    width: 360px;
+    spacing: 10px;
+}
+
+.ai-usage-section {
+    width: 358px;
+    spacing: 0;
+    border-radius: 12px;
+    border: 1px solid transparent;
+}
+
+.ai-usage-dark .ai-usage-section {
+    background-color: #0f2133;
+    border-color: #243242;
+}
+
+.ai-usage-light .ai-usage-section {
+    background-color: #ffffff;
+    border-color: #d3d3df;
+}
+
+.ai-usage-section-header {
+    width: 334px;
+    spacing: 8px;
+    padding: 9px 12px;
+    border-bottom: 1px solid transparent;
+}
+
+.ai-usage-dark .ai-usage-section-header {
+    border-bottom-color: #243242;
+}
+
+.ai-usage-light .ai-usage-section-header {
+    border-bottom-color: #d3d3df;
+}
+
+.ai-usage-section-content {
+    width: 334px;
+    spacing: 8px;
+    padding: 10px 12px 12px;
+}
+
+.ai-usage-provider-name {
+    font-size: 10.5pt;
+    font-weight: 700;
+}
+
+.ai-usage-group-name {
+    font-weight: 600;
+    margin-top: 2px;
+}
+
+.ai-usage-badge {
+    font-size: 8pt;
+    font-weight: 600;
+    padding: 2px 9px;
+    border-radius: 99px;
+}
+
+.ai-usage-dark .ai-usage-badge-warning {
+    background-color: #4c3200;
+    color: #ffeb94;
+}
+
+.ai-usage-light .ai-usage-badge-warning {
+    background-color: #fff5c7;
+    color: #4c3200;
+}
+
+.ai-usage-dark .ai-usage-badge-alert {
+    background-color: #4a1911;
+    color: #ffa094;
+}
+
+.ai-usage-light .ai-usage-badge-alert {
+    background-color: #ffd2cc;
+    color: #4a1911;
+}
+
+.ai-usage-dark .ai-usage-badge-neutral {
+    background-color: #1a2b3d;
+    color: #f3f3f6;
+}
+
+.ai-usage-light .ai-usage-badge-neutral {
+    background-color: #e3e3e8;
+    color: #071627;
+}
+
+.ai-usage-window {
+    width: 334px;
+    spacing: 4px;
+}
+
+.ai-usage-window-row {
+    width: 334px;
+    spacing: 8px;
+}
+
+.ai-usage-window-label {
+    font-size: 9pt;
+}
+
+.ai-usage-window-percent {
+    font-size: 9pt;
+    font-weight: 700;
+    font-feature-settings: "tnum";
+}
+
+.ai-usage-meter-track,
+.ai-usage-meter-fill {
+    height: 6px;
+}
+
+.ai-usage-meter-track {
+    width: 332px;
+    border-radius: 4px;
+    border: 1px solid transparent;
+}
+
+.ai-usage-dark .ai-usage-meter-track {
+    background-color: #071627;
+    border-color: #8a98a8;
+}
+
+.ai-usage-light .ai-usage-meter-track {
+    background-color: #f3f3f6;
+    border-color: #565776;
+}
+
+.ai-usage-meter-fill {
+    border-radius: 2px;
+}
+
+.ai-usage-dark .ai-usage-meter-fill.ai-level-ok {
+    background-color: #0df2d7;
+}
+
+.ai-usage-dark .ai-usage-meter-fill.ai-level-warn {
+    background-color: #ffdb70;
+}
+
+.ai-usage-dark .ai-usage-meter-fill.ai-level-crit {
+    background-color: #ff4b33;
+}
+
+.ai-usage-light .ai-usage-meter-fill.ai-level-ok {
+    background-color: #007375;
+}
+
+.ai-usage-light .ai-usage-meter-fill.ai-level-warn {
+    background-color: #ffdb70;
+}
+
+.ai-usage-light .ai-usage-meter-fill.ai-level-crit {
+    background-color: #b92b18;
+}
+
+.ai-usage-message {
+    width: 316px;
+    spacing: 5px;
+    padding: 6px 9px;
+    border-radius: 8px;
+    font-size: 8.5pt;
+    font-weight: 600;
+}
+
+.ai-usage-dark .ai-usage-message-warning {
+    background-color: #4c3200;
+}
+
+.ai-usage-light .ai-usage-message-warning {
+    background-color: #fff5c7;
+}
+
+.ai-usage-dark .ai-usage-message-warning,
+.ai-usage-dark .ai-usage-message-warning .ai-usage-message-icon {
+    color: #ffeb94;
+}
+
+.ai-usage-light .ai-usage-message-warning,
+.ai-usage-light .ai-usage-message-warning .ai-usage-message-icon {
+    color: #4c3200;
+}
+
+.ai-usage-dark .ai-usage-message-alert {
+    background-color: #4a1911;
+}
+
+.ai-usage-light .ai-usage-message-alert {
+    background-color: #ffd2cc;
+}
+
+.ai-usage-dark .ai-usage-message-alert,
+.ai-usage-dark .ai-usage-message-alert .ai-usage-message-icon {
+    color: #ffa094;
+}
+
+.ai-usage-light .ai-usage-message-alert,
+.ai-usage-light .ai-usage-message-alert .ai-usage-message-icon {
+    color: #4a1911;
+}
+
+.ai-usage-dark .ai-usage-message-neutral {
+    background-color: #1a2b3d;
+}
+
+.ai-usage-light .ai-usage-message-neutral {
+    background-color: #e3e3e8;
+}
+
+.ai-usage-dark .ai-usage-message-neutral,
+.ai-usage-dark .ai-usage-message-neutral .ai-usage-message-icon {
+    color: #f3f3f6;
+}
+
+.ai-usage-light .ai-usage-message-neutral,
+.ai-usage-light .ai-usage-message-neutral .ai-usage-message-icon {
+    color: #071627;
+}
+
+.ai-usage-skeleton-label {
+    width: 72px;
+    height: 10px;
+    border-radius: 4px;
+}
+
+.ai-usage-skeleton-bar {
+    width: 334px;
+    height: 8px;
+    border-radius: 4px;
+}
+
+.ai-usage-dark .ai-usage-skeleton {
+    background-color: rgba(243, 243, 246, 0.10);
+}
+
+.ai-usage-light .ai-usage-skeleton {
+    background-color: rgba(7, 22, 39, 0.10);
+}

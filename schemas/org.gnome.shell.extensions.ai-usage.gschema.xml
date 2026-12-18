@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.ai-usage" path="/org/gnome/shell/extensions/ai-usage/">
+    <key name="refresh-interval-minutes" type="i">
+      <range min="1" max="120"/>
+      <default>5</default>
+      <summary>Usage refresh interval</summary>
+      <description>Minutes between automatic usage checks.</description>
+    </key>
+  </schema>
+</schemalist>
