@@ -15,12 +15,12 @@ meters and failures isolated per provider.
 
 - Percentages mean usage consumed. Color thresholds: teal below 80%, warning
   from 80%, critical from 95%.
-- Automatic refresh every 5 minutes (configurable from the settings button in
-  the popup) and on menu open when data is older than 2 minutes, plus a manual
+- Automatic refresh on the configured interval (default 5 minutes) and a manual
   refresh button.
 - In-memory cache retained as stale when a refresh fails, and cleared when a
   provider is signed out.
 - HTTP 429 responses back off from 5 to 30 minutes, honoring `Retry-After`.
+- Opening the popup only re-renders cached data; it does not fetch.
 - Bifrost Teal Section cards for dark and light color schemes.
 
 ## Data sources
