@@ -5,6 +5,12 @@ Antigravity usage allowances you have consumed. A combined top-bar indicator
 shows one percentage per provider; open it for reset countdowns, per-window
 meters and failures isolated per provider.
 
+## Screenshots
+
+| Dark | Light |
+| --- | --- |
+| ![Popup in dark theme](screenshots/popup-dark.png) | ![Popup in light theme](screenshots/popup-light.png) |
+
 ## Features
 
 - Percentages mean usage consumed. Color thresholds: teal below 80%, warning
