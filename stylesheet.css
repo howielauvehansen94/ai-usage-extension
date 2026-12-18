@@ -8,12 +8,6 @@
     spacing: 4px;
 }
 
-.ai-usage-panel-code {
-    font-size: 8pt;
-    font-weight: 600;
-    color: rgba(255, 255, 255, 0.72);
-}
-
 .ai-usage-panel-warn {
     color: #ffdb70;
 }

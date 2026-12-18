@@ -19,6 +19,7 @@ export default class AiUsageExtension extends Extension {
         );
         this._indicator = new UsageIndicator(this._controller, {
             onOpenSettings: () => this.openPreferences(),
+            iconDir: this.dir.get_child('assets').get_child('providers').get_path(),
         });
         Main.panel.addToStatusArea(this.uuid, this._indicator);
         void this._controller.start();
