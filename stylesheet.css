@@ -41,19 +41,16 @@
     width: 360px;
     padding: 12px;
     border-radius: 12px;
-    border: 1px solid transparent;
     spacing: 10px;
 }
 
 .ai-usage-dark {
     background-color: #071627;
-    border-color: #243242;
     color: #f3f3f6;
 }
 
 .ai-usage-light {
     background-color: #f3f3f6;
-    border-color: #d3d3df;
     color: #071627;
 }
 
