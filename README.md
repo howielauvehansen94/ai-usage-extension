@@ -9,7 +9,7 @@ meters and failures isolated per provider.
 
 | Dark | Light |
 | --- | --- |
-| ![Popup in dark theme](screenshots/popup-dark.png) | ![Popup in light theme](screenshots/popup-light.png) |
+| ![Popup and top-bar provider icons in dark theme](screenshots/popup-dark.png) | ![Popup and top-bar provider icons in light theme](screenshots/popup-light.png) |
 
 ## Features
 
