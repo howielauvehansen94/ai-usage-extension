@@ -32,6 +32,13 @@
     color: #ff4b33;
 }
 
+.popup-menu-content.ai-usage-popup-menu {
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    box-shadow: none;
+}
+
 .popup-menu-item.ai-usage-menu-item,
 .ai-usage-menu-item {
     padding: 0;
